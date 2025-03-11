@@ -1,6 +1,6 @@
 "use strict";
 
-const nitterDefault = "https://nitter.net";
+const nitterDefault = "https://xcancel.com";
 
 let instance;
 let nitterDisabled;
@@ -54,6 +54,9 @@ browser.webRequest.onBeforeRequest.addListener(
   },
   {
     urls: [
+      "*://x.com/*",
+      "*://www.x.com/*",
+      "*://mobile.x.com/*",
       "*://twitter.com/*",
       "*://www.twitter.com/*",
       "*://mobile.twitter.com/*",
